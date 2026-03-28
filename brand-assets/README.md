@@ -240,7 +240,7 @@ jq . brand-assets/brand-config.json
 For questions about DuraDX brand usage or to request custom assets:
 
 - Design: design@netadx.ai
-- Project: https://github.com/duradx-oss/duradx
+- Project: https://github.com/netadx1ai/duradx-oss
 - Company: https://netadx.ai
 
 ---

@@ -174,7 +174,7 @@
 			<div class="flex items-center justify-between">
 				<dt class="text-gray-500 dark:text-gray-400">Documentation</dt>
 				<dd>
-					<a href="https://github.com/duradx-oss/duradx" target="_blank" rel="noopener" class="text-violet-600 hover:underline dark:text-violet-400">
+					<a href="https://github.com/netadx1ai/duradx-oss" target="_blank" rel="noopener" class="text-violet-600 hover:underline dark:text-violet-400">
 						GitHub
 					</a>
 				</dd>

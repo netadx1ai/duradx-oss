@@ -317,4 +317,4 @@ MIT
 
 ---
 
-Built by [DuraDX Contributors](https://github.com/duradx-oss)
+Built by [DuraDX Contributors](https://github.com/netadx1ai/duradx-oss)

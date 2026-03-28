@@ -5,7 +5,7 @@
 DuraDX is a durable workflow library for Rust with multi-database support.
 Every step inside a workflow is checkpointed. Process crashes, restarts, or redeploys are handled automatically — workflows resume from the last completed step.
 
-Repository: `duradx-oss/duradx`
+Repository: `netadx1ai/duradx-oss`
 Language: Rust (edition 2021, MSRV 1.75)
 Runtime: tokio (multi-threaded)
 Databases: PostgreSQL 14+, CockroachDB, SQLite, RocksDB, FoundationDB
@@ -245,4 +245,4 @@ dag-workflows, workers, security, observability.
 
 ---
 
-Built by [DuraDX Contributors](https://github.com/duradx-oss)
+Built by [DuraDX Contributors](https://github.com/netadx1ai/duradx-oss)
